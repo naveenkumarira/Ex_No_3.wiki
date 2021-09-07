@@ -1,7 +1,8 @@
 Experiment 3: Develop a native calculator application
 
 **Steps to create a project:**
-1: Click on** Create new project** or **File -> New -> New Project**
+
+1: Click on **Create new project** or **File -> New -> New Project**
 ![](https://github.com/naveenkumarira/Ex_No_2/blob/master/SCREENSHOT/image1_create_new_project.png)
 2. Select an **empty activity** in the **Phone and Tablet** Tab
 ![](https://github.com/naveenkumarira/Ex_No_2/blob/master/SCREENSHOT/image2_create_activity.png)
